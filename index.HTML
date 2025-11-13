@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Landing Page Pribadi</title>
+    <style>
+        /* Reset dasar dan box model untuk konsistensi */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; /* Terapkan box model */
+        }
+
+        /* Styling keseluruhan halaman */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6e8efb, #a777e3);
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Container utama menggunakan Flexbox */
+        .container {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: rgba(0, 0, 0, 0.45);
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            padding: 30px;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #8e44ad;
+            padding-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+            font-weight: 700;
+            color: #f3eaff;
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Navigasi menu menggunakan Flexbox */
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #d6c1fc;
+            font-weight: 600;
+            font-size: 1.1rem;
+            padding: 8px 20px;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.12);
+            transition: background-color 0.3s ease, color 0.3s ease;
+            box-shadow: inset 0 0 8px #a777e3;
+        }
+
+        /* Efek hover pada menu navigasi */
+        nav a:hover {
+            background-color: #8e44ad;
+            color: #fff;
+            box-shadow: 0 0 12px #bc8dfc;
+        }
+
+        /* Konten utama menggunakan Flexbox, dengan sidebar */
+        .main-content {
+            display: flex;
+            gap: 30px;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        /* Profil section */
+        .profile {
+            flex: 2;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+            color: #fff;
+        }
+
+        .profile h2 {
+            margin-bottom: 15px;
+            font-size: 2rem;
+            color: #c9a7f4;
+        }
+
+        .profile p {
+            font-size: 1.15rem;
+            line-height: 1.6;
+            color: #e6dbf8;
+        }
+
+        /* Sidebar section */
+        .sidebar {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: inset 0 0 15px #8e44ad;
+            color: #d1c3f8;
+            font-size: 1rem;
+        }
+
+        .sidebar h3 {
+            margin-bottom: 15px;
+            border-bottom: 2px solid #bc8dfc;
+            padding-bottom: 8px;
+        }
+
+        .sidebar ul {
+            list-style-type: none;
+        }
+
+        .sidebar ul li {
+            margin: 12px 0;
+            padding-left: 15px;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        /* Custom bullet with before pseudo-element */
+        .sidebar ul li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #bc8dfc;
+            font-weight: bold;
+            font-size: 1.5rem;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        /* Hover effect sidebar items */
+        .sidebar ul li:hover {
+            color: #f4ccff;
+            cursor: default;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            color: #d6c1fc;
+            font-size: 0.9rem;
+            border-top: 2px solid #8e44ad;
+            padding: 15px 0 10px;
+            margin-top: 30px;
+            background: rgba(0, 0, 0, 0.25);
+            border-radius: 0 0 15px 15px;
+            box-shadow: inset 0 2px 10px #bc8dfc;
+        }
+
+        /* Responsive rules */
+        @media (max-width: 700px) {
+            .main-content {
+                flex-direction: column;
+            }
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Berisi Judul Halaman -->
+        <header>
+            <h1>Sayyid Madani Dzikri Rahmatullah</h1>
+        </header>
+
+        <!-- Navigasi/Menu -->
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#profile">Profil</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+
+        <!-- Konten utama -->
+        <div class="main-content">
+            <!-- Bagian Profil/Deskripsi Diri -->
+            <section class="profile" id="profile">
+                <h2>Hai, Perkenalkan Saya Sayyid Madani</h2>
+                <p>
+                    Saya adalah mahasiswa informatika STIKOM EL RAHMA yang sedang mempelajari ilmu komputer, berfokus pada pengembangan perangkat lunak, perancangan algoritma, dan pengelolaan sistem komputer. Saya ingin mendalami ilmu pemrograman, basis data, jaringan, keamanan informasi, dan mengembangkan aplikasi untuk memecahkan masalah teknis secara efisien. Selain itu, di EL RAHMA saya dilatih untuk berpikir logis dan kritis, serta memiliki keterampilan teknis dan lunak untuk beradaptasi di dunia kerja yang kompetitif.
+                </p>
+            </section>
+
+            <!-- Sidebar berisi skill atau info tambahan -->
+            <aside class="sidebar" id="skills">
+                <h3>SKILL</h3>
+                <ul>
+                    <li>Fotografi</li>
+                </ul>
+                <p>
+                   Hobi saya adalah mengambil gambar, saya sering mengambil gambar berkualitas tinggi menggunakan kamera atau handphone untuk berbagai keperluan, seperti seni, dokumentasi, dan komersial. tugas seorang fotografer itu merencanakan sesi pemotretan, mengatur pencahayaan dan komposisi, mengambil gambar, serta menyunting hasil akhir. SERU POOL POKONYA👌
+                </p>
+            </aside>
+        </div>
+
+        <!-- Footer berisi kontak dan hak cipta -->
+        <footer id="contact">
+            <p> <a href="https://www.instagram.com/sayyidmdani?igsh=MW42dHg3MmJ5aHV4" style="color: white;"> My Instagram </a> | &male; 2025 Say Mad</p>
+        </footer>
+    </div>
+</body>
+</html>
